@@ -1,0 +1,126 @@
+[
+  {
+    "id": "volt",
+    "name": "VOLT",
+    "role": "Assault",
+    "description": "A balanced breaker with a cyan energy rifle, a close pulse, and a short overcharge.",
+    "max_health": 100,
+    "max_energy": 100,
+    "speed": 96,
+    "radius": 6.2,
+    "color": [56, 189, 248],
+    "strengths": ["Balanced movement", "Reliable attack damage", "Beginner-friendly"],
+    "weaknesses": ["Limited defensive abilities"],
+    "abilities": {
+      "primary": {"name": "Energy Shot", "description": "Fire a cyan bolt.", "handler": "projectile", "energy": 0, "cooldown": 0.28, "params": {"damage": 12, "speed": 280, "radius": 2.6, "lifetime": 0.82, "kind": 1}},
+      "secondary": {"name": "Pulse Burst", "description": "Short-range energy explosion.", "handler": "aoe", "energy": 26, "cooldown": 6.0, "params": {"damage": 18, "radius": 48}},
+      "ability_q": {"name": "Overcharge", "description": "Temporarily increase outgoing damage.", "handler": "buff_damage", "energy": 30, "cooldown": 12.0, "params": {"mult": 1.4, "duration": 4.0}},
+      "ultimate": {"name": "Storm Pulse", "description": "A larger pulse that extends Pulse Burst.", "handler": "aoe", "energy": 40, "cooldown": 14.0, "params": {"damage": 26, "radius": 70}},
+      "dash": {"name": "Combat Dash", "description": "Quick directional burst.", "handler": "dash", "energy": 15, "cooldown": 3.5, "params": {"distance": 92, "duration": 0.14, "phase": false}}
+    }
+  },
+  {
+    "id": "titan",
+    "name": "TITAN",
+    "role": "Tank",
+    "description": "Heavy orange plating, a slow cannon, and tools that hold a position.",
+    "max_health": 150,
+    "max_energy": 90,
+    "speed": 72,
+    "radius": 7.0,
+    "color": [249, 115, 22],
+    "strengths": ["High durability", "Strong defense", "Core protection"],
+    "weaknesses": ["Slower movement", "Longer cooldowns"],
+    "abilities": {
+      "primary": {"name": "Heavy Shot", "description": "Slow, heavy projectile.", "handler": "projectile", "energy": 0, "cooldown": 0.5, "params": {"damage": 18, "speed": 200, "radius": 3.2, "lifetime": 0.95, "kind": 2}},
+      "secondary": {"name": "Energy Shield", "description": "Absorb incoming damage.", "handler": "shield", "energy": 24, "cooldown": 8.0, "params": {"amount": 50, "duration": 4.0}},
+      "ability_q": {"name": "Defensive Slam", "description": "Damage and knock nearby enemies outward.", "handler": "slam", "energy": 28, "cooldown": 7.0, "params": {"damage": 20, "radius": 46, "knockback": 36}},
+      "ability_e": {"name": "Guardian Barrier", "description": "Raise a short temporary wall.", "handler": "barrier", "energy": 30, "cooldown": 11.0, "params": {"length": 3, "duration": 5.0}},
+      "ultimate": {"name": "Aegis", "description": "A stronger shield and a brief barrier.", "handler": "ultimate_titan", "energy": 45, "cooldown": 16.0, "params": {"amount": 70, "duration": 4.5, "length": 3}},
+      "dash": {"name": "Brace Step", "description": "A short defensive dash.", "handler": "dash", "energy": 16, "cooldown": 4.5, "params": {"distance": 58, "duration": 0.12, "phase": false}}
+    }
+  },
+  {
+    "id": "phantom",
+    "name": "PHANTOM",
+    "role": "Scout",
+    "description": "A light purple flanker built to carry the core and leave a fight.",
+    "max_health": 75,
+    "max_energy": 110,
+    "speed": 120,
+    "radius": 5.6,
+    "color": [168, 85, 247],
+    "strengths": ["Fast movement", "Strong pursuit and escape", "Core transport"],
+    "weaknesses": ["Lower health", "Limited sustained combat"],
+    "abilities": {
+      "primary": {"name": "Rapid Shot", "description": "Fast, light bolts.", "handler": "projectile", "energy": 0, "cooldown": 0.16, "params": {"damage": 7, "speed": 330, "radius": 2.2, "lifetime": 0.7, "kind": 3}},
+      "secondary": {"name": "Evasion", "description": "Briefly move faster and take less damage.", "handler": "evasion", "energy": 22, "cooldown": 8.0, "params": {"duration": 1.1, "speed_mult": 1.28, "resist": 0.55}},
+      "ability_q": {"name": "Shadow Strike", "description": "Dash forward and damage enemies you pass.", "handler": "dash_strike", "energy": 26, "cooldown": 7.0, "params": {"distance": 86, "duration": 0.12, "damage": 20}},
+      "ultimate": {"name": "Nightfall", "description": "A longer shadow strike.", "handler": "dash_strike", "energy": 36, "cooldown": 13.0, "params": {"distance": 120, "duration": 0.14, "damage": 28}},
+      "dash": {"name": "Phase Dash", "description": "Slip through obstacles.", "handler": "dash", "energy": 18, "cooldown": 3.2, "params": {"distance": 100, "duration": 0.14, "phase": true}}
+    }
+  },
+  {
+    "id": "pulse",
+    "name": "PULSE",
+    "role": "Support",
+    "description": "Green repair gear that keeps a team in the fight.",
+    "max_health": 90,
+    "max_energy": 140,
+    "speed": 91,
+    "radius": 6.2,
+    "color": [34, 197, 94],
+    "strengths": ["Repairs teammates", "Restores energy", "Sustains long fights"],
+    "weaknesses": ["Lower offensive power"],
+    "abilities": {
+      "primary": {"name": "Support Shot", "description": "A light repair-sidearm bolt.", "handler": "projectile", "energy": 0, "cooldown": 0.34, "params": {"damage": 9, "speed": 260, "radius": 2.4, "lifetime": 0.8, "kind": 4}},
+      "secondary": {"name": "Repair Pulse", "description": "Heal nearby allies.", "handler": "heal_aoe", "energy": 28, "cooldown": 6.5, "params": {"heal": 26, "radius": 74}},
+      "ability_q": {"name": "Energy Transfer", "description": "Give energy to the nearest ally.", "handler": "energy_gift", "energy": 30, "cooldown": 7.0, "params": {"amount": 28, "radius": 90}},
+      "ability_e": {"name": "Recovery Field", "description": "Leave a healing zone.", "handler": "heal_zone", "energy": 36, "cooldown": 12.0, "params": {"per_sec": 12, "radius": 64, "duration": 5.0}},
+      "ultimate": {"name": "Sanctuary", "description": "A recovery field plus energy for nearby allies.", "handler": "ultimate_pulse", "energy": 48, "cooldown": 16.0, "params": {"per_sec": 14, "radius": 78, "duration": 5.0, "amount": 20}},
+      "dash": {"name": "Field Step", "description": "Reposition toward an ally.", "handler": "dash", "energy": 14, "cooldown": 3.6, "params": {"distance": 84, "duration": 0.13, "phase": false}}
+    }
+  },
+  {
+    "id": "forge",
+    "name": "FORGE",
+    "role": "Engineer",
+    "description": "Yellow industrial armor that turns a lane into a defended nest.",
+    "max_health": 110,
+    "max_energy": 110,
+    "speed": 82,
+    "radius": 6.4,
+    "color": [234, 179, 8],
+    "strengths": ["Defensive positioning", "Area control"],
+    "weaknesses": ["Needs setup time", "Limited mobility"],
+    "abilities": {
+      "primary": {"name": "Standard Shot", "description": "A steady industrial bolt.", "handler": "projectile", "energy": 0, "cooldown": 0.36, "params": {"damage": 11, "speed": 250, "radius": 2.5, "lifetime": 0.84, "kind": 5}},
+      "secondary": {"name": "Repair Device", "description": "Repair yourself, nearby allies, and your turret.", "handler": "repair_device", "energy": 26, "cooldown": 8.0, "params": {"heal": 22, "radius": 62, "turret": 30}},
+      "ability_q": {"name": "Deploy Turret", "description": "Place a turret that fires at enemies.", "handler": "turret", "energy": 34, "cooldown": 12.0, "params": {"lifetime": 10, "damage": 8, "range": 150, "fire_rate": 0.7}},
+      "ability_e": {"name": "Temporary Barrier", "description": "Deploy a short wall.", "handler": "barrier", "energy": 28, "cooldown": 10.0, "params": {"length": 3, "duration": 6.0}},
+      "ultimate": {"name": "Bulwark", "description": "Deploy a turret and a barrier together.", "handler": "ultimate_forge", "energy": 50, "cooldown": 18.0, "params": {"length": 3, "duration": 6.0, "lifetime": 10, "damage": 8, "range": 150, "fire_rate": 0.65}},
+      "dash": {"name": "Anchor Step", "description": "A short step between setups.", "handler": "dash", "energy": 14, "cooldown": 4.0, "params": {"distance": 70, "duration": 0.12, "phase": false}}
+    }
+  },
+  {
+    "id": "nova",
+    "name": "NOVA",
+    "role": "Controller",
+    "description": "Red experimental gear that slows, drains, and pulls a fight apart.",
+    "max_health": 95,
+    "max_energy": 130,
+    "speed": 86,
+    "radius": 6.2,
+    "color": [239, 68, 68],
+    "strengths": ["Disrupts movement", "Controls space"],
+    "weaknesses": ["High energy consumption"],
+    "abilities": {
+      "primary": {"name": "Disruption Shot", "description": "A bolt that slows on hit.", "handler": "projectile", "energy": 4, "cooldown": 0.38, "params": {"damage": 9, "speed": 250, "radius": 2.6, "lifetime": 0.8, "kind": 6, "slow": 0.62, "slow_dur": 1.4}},
+      "secondary": {"name": "Slow Field", "description": "Leave a field that slows enemies.", "handler": "slow_zone", "energy": 32, "cooldown": 9.0, "params": {"radius": 72, "duration": 4.0, "factor": 0.55}},
+      "ability_q": {"name": "Energy Drain", "description": "Steal energy from nearby enemies.", "handler": "drain", "energy": 18, "cooldown": 8.0, "params": {"radius": 80, "drain": 22, "damage": 8}},
+      "ability_e": {"name": "Gravity Pulse", "description": "Pull enemies inward and damage them.", "handler": "gravity", "energy": 34, "cooldown": 11.0, "params": {"radius": 92, "damage": 12, "pull": 34}},
+      "ultimate": {"name": "Singularity", "description": "Pull enemies in and leave a slow field.", "handler": "ultimate_nova", "energy": 48, "cooldown": 16.0, "params": {"radius": 100, "damage": 14, "pull": 40, "duration": 3.5, "factor": 0.5}},
+      "dash": {"name": "Vector Step", "description": "Reposition around a controlled zone.", "handler": "dash", "energy": 16, "cooldown": 3.8, "params": {"distance": 80, "duration": 0.13, "phase": false}}
+    }
+  }
+]

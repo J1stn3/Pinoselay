@@ -1,0 +1,8 @@
+{
+  "core_delivery": 100,
+  "elimination": 20,
+  "assist": 10,
+  "station_capture": 30,
+  "defense_objective": 15,
+  "wave_clear": 100
+}

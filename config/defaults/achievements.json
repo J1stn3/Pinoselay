@@ -1,0 +1,13 @@
+[
+  {"id": "first_victory", "title": "First Victory", "description": "Win a competitive match.", "stat": "wins", "target": 1},
+  {"id": "first_core", "title": "First Core Capture", "description": "Pick up an energy core.", "stat": "core_captures", "target": 1},
+  {"id": "first_blood", "title": "First Blood", "description": "Eliminate an opponent.", "stat": "eliminations", "target": 1},
+  {"id": "core_collector", "title": "Core Collector", "description": "Deliver 10 energy cores.", "stat": "core_deliveries", "target": 10},
+  {"id": "arena_champion", "title": "Arena Champion", "description": "Win 20 matches.", "stat": "wins", "target": 20},
+  {"id": "tactical_defender", "title": "Tactical Defender", "description": "Secure 10 defensive objectives.", "stat": "objectives_secured", "target": 10},
+  {"id": "team_player", "title": "Team Player", "description": "Earn 15 assists.", "stat": "assists", "target": 15},
+  {"id": "survival_specialist", "title": "Survival Specialist", "description": "Survive to wave 5.", "stat": "best_survival_wave", "target": 5},
+  {"id": "ai_challenger", "title": "AI Challenger", "description": "Defeat AI opponents 5 times.", "stat": "ai_wins", "target": 5},
+  {"id": "lan_warrior", "title": "LAN Warrior", "description": "Finish 3 local network matches.", "stat": "lan_matches", "target": 3},
+  {"id": "ultimate_breaker", "title": "Ultimate Breaker", "description": "Win 10 matches and deliver 25 cores.", "stat": "ultimate", "target": 1}
+]

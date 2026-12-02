@@ -1,0 +1,24 @@
+{
+  "modes": {
+    "tutorial": {"label": "Tutorial", "players": 1, "team": false},
+    "practice": {"label": "Practice", "players": 1, "team": false},
+    "duel_ai": {"label": "1v1 vs AI", "players": 2, "team": true},
+    "duel_lan": {"label": "1v1 Local", "players": 2, "team": true},
+    "team_2v2": {"label": "2v2 Team Battle", "players": 4, "team": true},
+    "team_3v3": {"label": "3v3 Team Battle", "players": 6, "team": true},
+    "team_4v4": {"label": "4v4 Team Battle", "players": 8, "team": true},
+    "team_5v5": {"label": "5v5 Team Battle", "players": 10, "team": true},
+    "ffa": {"label": "Free-for-All", "players": 6, "team": false},
+    "coop": {"label": "Cooperative", "players": 6, "team": true},
+    "survival": {"label": "Survival", "players": 6, "team": true},
+    "custom": {"label": "Custom Match", "players": 6, "team": true}
+  },
+  "match": {
+    "duration": 300,
+    "win_score": 500,
+    "respawn": 3,
+    "core_respawn": 5,
+    "overtime": true,
+    "friendly_fire": false
+  }
+}

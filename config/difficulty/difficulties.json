@@ -1,0 +1,6 @@
+{
+  "easy": {"reaction": 0.85, "decision": 0.5, "aim_error": 25, "perception": 210, "dodge": false, "advanced": false},
+  "normal": {"reaction": 0.5, "decision": 0.3, "aim_error": 15, "perception": 250, "dodge": true, "advanced": false},
+  "hard": {"reaction": 0.3, "decision": 0.2, "aim_error": 8, "perception": 300, "dodge": true, "advanced": true},
+  "expert": {"reaction": 0.18, "decision": 0.125, "aim_error": 4, "perception": 340, "dodge": true, "advanced": true}
+}

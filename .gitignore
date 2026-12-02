@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.spec.bak
+*.egg-info/
+.idea/
+.vs/
+*.log
+corebreak.db
+*.db-journal
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "complete_match": 40,
+  "win": 70,
+  "core_delivery": 12,
+  "assist": 3,
+  "elimination": 4,
+  "survival_wave": 25,
+  "level_base": 100,
+  "level_step": 25
+}
